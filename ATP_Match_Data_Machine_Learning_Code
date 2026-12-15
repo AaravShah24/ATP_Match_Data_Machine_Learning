@@ -59,7 +59,7 @@ XGBmodel = XGBClassifier(n_estimators=100, learning_rate=0.1, max_depth=6, rando
 XGBmodel.fit(X_train, y_train)
 XGB_y_pred = XGBmodel.predict(X_test)
 XGBaccuracy = accuracy_score(y_test, XGB_y_pred)
-print("Accuracy Score", XGBaccuracy)
+print("XGB Accuracy:", XGBaccuracy)
 plt.figure()
 plt.bar(["Random Forest", "Logistic Regression", "XGBoost"], [RandomForestAccuracy, LogisticRegressionAccuracy, XGBaccuracy])
 plt.ylabel("Accuracy")
